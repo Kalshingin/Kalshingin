@@ -1,16 +1,16 @@
-## Hi there 👋
+Hi, I'm Hassan Ahmad Abdullahi (Kalshingi) 👋
+I am a Software Engineer and the Solo Founder & CEO of FiCore Africa. I built the FiCore platform from the first line of code to its full deployment.
 
-<!--
-**Kalshingin/Kalshingin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ My Current Focus
+🛠️ Building FiCore Africa: A mobile-first accounting solution for African entrepreneurs.
 
-Here are some ideas to get you started:
+🎙️ Developing localized AI Voice Logging for Nigerian Pidgin and Hausa.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📈 Empowering 10,000+ SMEs with automated tax-ready bookkeeping.
+
+💻 Technical Stack
+JavaScript, Flutter, Python
+
+📬 Connect with Me
+Website: ficoreafrica.com
+Email: hassanahmad@ficoreafrica.com or realkalshingin@gmail.com
