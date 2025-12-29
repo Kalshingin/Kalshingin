@@ -1,4 +1,4 @@
-Hi, I'm Hassan Ahmad Abdullahi (Kalshingi) 👋
+Hi, I'm Hassan Ahmad Abdullahi (Kalshingin) 👋
 I am a Software Engineer and the Solo Founder & CEO of FiCore Africa. I built the FiCore platform from the first line of code to its full deployment.
 
  My Current Focus
